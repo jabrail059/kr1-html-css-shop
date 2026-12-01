@@ -1,0 +1,61 @@
+[
+  {
+    "page": "catalog.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "contacts.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "index.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "product-backpack.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "product-headphones.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "product-lamp.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "product-mug.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "product-organizer.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "product-stand.html",
+    "mode": "mobile",
+    "score": 1,
+    "failed": []
+  },
+  {
+    "page": "catalog.html",
+    "mode": "desktop",
+    "score": 1
+  }
+]

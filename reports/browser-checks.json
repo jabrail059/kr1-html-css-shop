@@ -1,0 +1,1101 @@
+{
+  "date": "2026-12-01T09:20:07.734Z",
+  "browser": "158.0.8127.36",
+  "base": "http://127.0.0.1:8765",
+  "layouts": [
+    {
+      "file": "catalog.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 294
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-480.webp",
+          "width": 294
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-480.webp",
+          "width": 294
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 294
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-480.webp",
+          "width": 294
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-480.webp",
+          "width": 294
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "contacts.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "index.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 294
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-480.webp",
+          "width": 294
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 294
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-backpack.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-480.webp",
+          "width": 328
+        }
+      ],
+      "table": [
+        {
+          "width": 328,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-headphones.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-480.webp",
+          "width": 328
+        }
+      ],
+      "table": [
+        {
+          "width": 328,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-lamp.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 328
+        }
+      ],
+      "table": [
+        {
+          "width": 328,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-mug.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 328
+        }
+      ],
+      "table": [
+        {
+          "width": 328,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-organizer.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-480.webp",
+          "width": 328
+        }
+      ],
+      "table": [
+        {
+          "width": 328,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-stand.html",
+      "width": 360,
+      "viewport": 360,
+      "document": 360,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/stand-480.webp",
+          "width": 328
+        }
+      ],
+      "table": [
+        {
+          "width": 328,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "catalog.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 364
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-480.webp",
+          "width": 364
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-480.webp",
+          "width": 364
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 364
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-480.webp",
+          "width": 364
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-480.webp",
+          "width": 364
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "contacts.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "index.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 364
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-480.webp",
+          "width": 364
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 364
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-backpack.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-480.webp",
+          "width": 398
+        }
+      ],
+      "table": [
+        {
+          "width": 398,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-headphones.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-480.webp",
+          "width": 398
+        }
+      ],
+      "table": [
+        {
+          "width": 398,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-lamp.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 398
+        }
+      ],
+      "table": [
+        {
+          "width": 398,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-mug.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 398
+        }
+      ],
+      "table": [
+        {
+          "width": 398,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-organizer.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-480.webp",
+          "width": 398
+        }
+      ],
+      "table": [
+        {
+          "width": 398,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-stand.html",
+      "width": 430,
+      "viewport": 430,
+      "document": 430,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/stand-480.webp",
+          "width": 398
+        }
+      ],
+      "table": [
+        {
+          "width": 398,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "catalog.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 318
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 318
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-480.webp",
+          "width": 318
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 318
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-480.webp",
+          "width": 318
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-480.webp",
+          "width": 318
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "contacts.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "index.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-480.webp",
+          "width": 318
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 318
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 318
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-backpack.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-960.webp",
+          "width": 344
+        }
+      ],
+      "table": [
+        {
+          "width": 344,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-headphones.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-960.webp",
+          "width": 344
+        }
+      ],
+      "table": [
+        {
+          "width": 344,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-lamp.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-960.webp",
+          "width": 344
+        }
+      ],
+      "table": [
+        {
+          "width": 344,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-mug.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 344
+        }
+      ],
+      "table": [
+        {
+          "width": 344,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-organizer.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-960.webp",
+          "width": 344
+        }
+      ],
+      "table": [
+        {
+          "width": 344,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-stand.html",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 344
+        }
+      ],
+      "table": [
+        {
+          "width": 344,
+          "scrollWidth": 420
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "catalog.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-960.webp",
+          "width": 199
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 199
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-960.webp",
+          "width": 199
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 199
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-960.webp",
+          "width": 199
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-960.webp",
+          "width": 199
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "contacts.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "index.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-960.webp",
+          "width": 281
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 281
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 281
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-backpack.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-960.webp",
+          "width": 472
+        }
+      ],
+      "table": [
+        {
+          "width": 472,
+          "scrollWidth": 472
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-headphones.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-960.webp",
+          "width": 472
+        }
+      ],
+      "table": [
+        {
+          "width": 472,
+          "scrollWidth": 472
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-lamp.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-960.webp",
+          "width": 472
+        }
+      ],
+      "table": [
+        {
+          "width": 472,
+          "scrollWidth": 472
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-mug.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 472
+        }
+      ],
+      "table": [
+        {
+          "width": 472,
+          "scrollWidth": 472
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-organizer.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-960.webp",
+          "width": 472
+        }
+      ],
+      "table": [
+        {
+          "width": 472,
+          "scrollWidth": 472
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-stand.html",
+      "width": 1024,
+      "viewport": 1024,
+      "document": 1024,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 472
+        }
+      ],
+      "table": [
+        {
+          "width": 472,
+          "scrollWidth": 472
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "catalog.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-960.webp",
+          "width": 241
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 241
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-960.webp",
+          "width": 241
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 241
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-960.webp",
+          "width": 241
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-960.webp",
+          "width": 241
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "contacts.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-960.webp",
+          "width": 322
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 322
+        },
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 322
+        }
+      ],
+      "table": [],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-backpack.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/backpack-960.webp",
+          "width": 534
+        }
+      ],
+      "table": [
+        {
+          "width": 534,
+          "scrollWidth": 534
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-headphones.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/headphones-960.webp",
+          "width": 534
+        }
+      ],
+      "table": [
+        {
+          "width": 534,
+          "scrollWidth": 534
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-lamp.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/lamp-960.webp",
+          "width": 534
+        }
+      ],
+      "table": [
+        {
+          "width": 534,
+          "scrollWidth": 534
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-mug.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/mug-480.webp",
+          "width": 534
+        }
+      ],
+      "table": [
+        {
+          "width": 534,
+          "scrollWidth": 534
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-organizer.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/organizer-960.webp",
+          "width": 534
+        }
+      ],
+      "table": [
+        {
+          "width": 534,
+          "scrollWidth": 534
+        }
+      ],
+      "responsiveCSS": true
+    },
+    {
+      "file": "product-stand.html",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "brokenImages": [],
+      "images": [
+        {
+          "src": "http://127.0.0.1:8765/images/stand-960.webp",
+          "width": 534
+        }
+      ],
+      "table": [
+        {
+          "width": 534,
+          "scrollWidth": 534
+        }
+      ],
+      "responsiveCSS": true
+    }
+  ],
+  "functional": [
+    {
+      "name": "Поиск: регистр, пробелы, пустой результат и сброс",
+      "passed": true
+    },
+    {
+      "name": "Категории и совместная работа поиска, фильтра, сортировки",
+      "passed": true
+    },
+    {
+      "name": "Сортировка цен по всему каталогу с учётом скидки",
+      "passed": true
+    },
+    {
+      "name": "Корзина: скидка, сумма, количество, удаление, переходы и перезагрузка",
+      "passed": true
+    },
+    {
+      "name": "Существующая форма: отклонение пустых полей и успешная заявка",
+      "passed": true
+    },
+    {
+      "name": "ПР15: функции цены, скидки, статуса и описания",
+      "passed": true
+    },
+    {
+      "name": "Фильтры и корзина на всех пяти ширинах, клавиатура и повреждённое хранилище",
+      "passed": true
+    }
+  ],
+  "console": [
+    {
+      "type": "table",
+      "text": "[Object, Object, Object, Object, Object, Object]"
+    },
+    {
+      "type": "log",
+      "text": "Лампа «Фокус»: 2 490,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Подставка «Угол»: 1 890,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Органайзер «Порядок»: 990,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Термокружка «Ритм»: 1 290,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Рюкзак «Маршрут»: 3 490,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Наушники «Такт»: 3 990,00 ₽. Статус: Нет в наличии."
+    },
+    {
+      "type": "log",
+      "text": "ПР15: скидка 300 Итог 990"
+    },
+    {
+      "type": "log",
+      "text": "ПР15: сравнения и логика true true"
+    },
+    {
+      "type": "table",
+      "text": "[Object, Object, Object, Object, Object, Object]"
+    },
+    {
+      "type": "log",
+      "text": "Лампа «Фокус»: 2 490,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Подставка «Угол»: 1 890,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Органайзер «Порядок»: 990,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Термокружка «Ритм»: 1 290,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Рюкзак «Маршрут»: 3 490,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Наушники «Такт»: 3 990,00 ₽. Статус: Нет в наличии."
+    },
+    {
+      "type": "log",
+      "text": "ПР15: скидка 300 Итог 990"
+    },
+    {
+      "type": "log",
+      "text": "ПР15: сравнения и логика true true"
+    },
+    {
+      "type": "table",
+      "text": "[Object, Object, Object, Object, Object, Object]"
+    },
+    {
+      "type": "log",
+      "text": "Лампа «Фокус»: 2 490,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Подставка «Угол»: 1 890,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Органайзер «Порядок»: 990,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Термокружка «Ритм»: 1 290,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Рюкзак «Маршрут»: 3 490,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Наушники «Такт»: 3 990,00 ₽. Статус: Нет в наличии."
+    },
+    {
+      "type": "log",
+      "text": "ПР15: скидка 300 Итог 990"
+    },
+    {
+      "type": "log",
+      "text": "ПР15: сравнения и логика true true"
+    },
+    {
+      "type": "table",
+      "text": "[Object, Object, Object, Object, Object, Object]"
+    },
+    {
+      "type": "log",
+      "text": "Лампа «Фокус»: 2 490,00 ₽. Статус: В наличии."
+    },
+    {
+      "type": "log",
+      "text": "Подставка «Угол»: 1 890,00 ₽. Статус: В наличии."
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

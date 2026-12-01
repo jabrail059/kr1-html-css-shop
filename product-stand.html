@@ -6,7 +6,11 @@
   <meta name="description" content="Подставка «Угол» — описание и характеристики товара.">
   <title>Подставка «Угол» — ShopProject</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +39,7 @@
 
     <article class="product-detail">
       <div class="product-detail__media">
-        <img class="product-detail__image" src="images/stand.jpg" alt="Чёрная складная подставка для ноутбука" width="960" height="1280" decoding="async">
+        <picture><source type="image/webp" srcset="images/stand-480.webp 480w, images/stand-960.webp 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)"><img class="product-detail__image" src="images/stand-480.jpg" srcset="images/stand-480.jpg 480w, images/stand.jpg 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)" alt="Чёрная складная подставка для ноутбука" width="960" height="1280" decoding="async"></picture>
       </div>
       <div class="product-detail__content">
         <p class="product-detail__category"><a href="catalog.html#desk">Для рабочего стола</a></p>
@@ -55,11 +59,7 @@
           <a class="button button--secondary" href="catalog.html#desk">Вернуться в каталог</a>
         </div>
         <h2 class="product-detail__heading">Характеристики</h2>
-        <dl class="product-detail__specs">
-            <div class="product-detail__spec-row"><dt>Для ноутбуков</dt><dd>До 16″</dd></div>
-            <div class="product-detail__spec-row"><dt>Угол наклона</dt><dd>15–45°</dd></div>
-            <div class="product-detail__spec-row"><dt>Корпус</dt><dd>Складной алюминиевый</dd></div>
-        </dl>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Характеристики товара, таблица с прокруткой"><table class="product-table"><caption>Характеристики товара</caption><tbody><tr><th scope="row">Для ноутбуков</th><td>До 16″</td></tr><tr><th scope="row">Угол наклона</th><td>15–45°</td></tr><tr><th scope="row">Корпус</th><td>Складной алюминиевый</td></tr></tbody></table></div>
       </div>
     </article>
 

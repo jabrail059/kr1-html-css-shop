@@ -6,7 +6,11 @@
   <meta name="description" content="Наушники «Такт» — описание и характеристики товара.">
   <title>Наушники «Такт» — ShopProject</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +39,7 @@
 
     <article class="product-detail">
       <div class="product-detail__media">
-        <img class="product-detail__image" src="images/headphones.jpg" alt="Чёрные полноразмерные наушники на тёмном фоне" width="960" height="641" decoding="async">
+        <picture><source type="image/webp" srcset="images/headphones-480.webp 480w, images/headphones-960.webp 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)"><img class="product-detail__image" src="images/headphones-480.jpg" srcset="images/headphones-480.jpg 480w, images/headphones.jpg 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)" alt="Чёрные полноразмерные наушники на тёмном фоне" width="960" height="641" decoding="async"></picture>
       </div>
       <div class="product-detail__content">
         <p class="product-detail__category"><a href="catalog.html#audio">Аудио</a></p>
@@ -55,11 +59,7 @@
           <a class="button button--secondary" href="catalog.html#audio">Вернуться в каталог</a>
         </div>
         <h2 class="product-detail__heading">Характеристики</h2>
-        <dl class="product-detail__specs">
-            <div class="product-detail__spec-row"><dt>Время работы</dt><dd>До 24 часов</dd></div>
-            <div class="product-detail__spec-row"><dt>Зарядка</dt><dd>USB-C</dd></div>
-            <div class="product-detail__spec-row"><dt>Амбушюры</dt><dd>Мягкие</dd></div>
-        </dl>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Характеристики товара, таблица с прокруткой"><table class="product-table"><caption>Характеристики товара</caption><tbody><tr><th scope="row">Время работы</th><td>До 24 часов</td></tr><tr><th scope="row">Зарядка</th><td>USB-C</td></tr><tr><th scope="row">Амбушюры</th><td>Мягкие</td></tr></tbody></table></div>
       </div>
     </article>
 

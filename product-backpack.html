@@ -6,7 +6,11 @@
   <meta name="description" content="Рюкзак «Маршрут» — описание и характеристики товара.">
   <title>Рюкзак «Маршрут» — ShopProject</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +39,7 @@
 
     <article class="product-detail">
       <div class="product-detail__media">
-        <img class="product-detail__image" src="images/backpack.jpg" alt="Красный рюкзак с передним карманом" width="960" height="1194" decoding="async">
+        <picture><source type="image/webp" srcset="images/backpack-480.webp 480w, images/backpack-960.webp 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)"><img class="product-detail__image" src="images/backpack-480.jpg" srcset="images/backpack-480.jpg 480w, images/backpack.jpg 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)" alt="Красный рюкзак с передним карманом" width="960" height="1194" decoding="async"></picture>
       </div>
       <div class="product-detail__content">
         <p class="product-detail__category"><a href="catalog.html#travel">В дорогу</a></p>
@@ -55,11 +59,7 @@
           <a class="button button--secondary" href="catalog.html#travel">Вернуться в каталог</a>
         </div>
         <h2 class="product-detail__heading">Характеристики</h2>
-        <dl class="product-detail__specs">
-            <div class="product-detail__spec-row"><dt>Объём</dt><dd>18 л</dd></div>
-            <div class="product-detail__spec-row"><dt>Отделение для ноутбука</dt><dd>До 15,6″</dd></div>
-            <div class="product-detail__spec-row"><dt>Ткань</dt><dd>Водоотталкивающая</dd></div>
-        </dl>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Характеристики товара, таблица с прокруткой"><table class="product-table"><caption>Характеристики товара</caption><tbody><tr><th scope="row">Объём</th><td>18 л</td></tr><tr><th scope="row">Отделение для ноутбука</th><td>До 15,6″</td></tr><tr><th scope="row">Ткань</th><td>Водоотталкивающая</td></tr></tbody></table></div>
       </div>
     </article>
 
