@@ -9,6 +9,11 @@
   <meta property="og:description" content="Товары для учёбы, рабочего места и поездок.">
   <title>Каталог товаров — ShopProject</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-header">
@@ -58,7 +63,7 @@
           <div class="products-grid">
             <article class="product-card product-card--featured">
               <div class="product-card__media">
-                <img class="product-card__image" src="images/lamp.jpg" alt="Чёрная настольная лампа на светлом фоне" width="960" height="961" loading="lazy" decoding="async">
+                <picture><source type="image/webp" srcset="images/lamp-480.webp 480w, images/lamp-960.webp 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)"><img class="product-card__image" src="images/lamp-480.jpg" srcset="images/lamp-480.jpg 480w, images/lamp.jpg 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)" alt="Чёрная настольная лампа на светлом фоне" width="960" height="961" loading="lazy" decoding="async"></picture>
                 <span class="product-card__badge">Хит</span>
               </div>
               <p class="product-card__category">Для рабочего стола</p>
@@ -71,7 +76,7 @@
 
             <article class="product-card product-card--new">
               <div class="product-card__media">
-                <img class="product-card__image" src="images/stand.jpg" alt="Чёрная складная подставка для ноутбука" width="960" height="1280" loading="lazy" decoding="async">
+                <picture><source type="image/webp" srcset="images/stand-480.webp 480w, images/stand-960.webp 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)"><img class="product-card__image" src="images/stand-480.jpg" srcset="images/stand-480.jpg 480w, images/stand.jpg 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)" alt="Чёрная складная подставка для ноутбука" width="960" height="1280" loading="lazy" decoding="async"></picture>
                 <span class="product-card__badge product-card__badge--new">Новинка</span>
               </div>
               <p class="product-card__category">Для рабочего стола</p>
@@ -84,7 +89,7 @@
 
             <article class="product-card product-card--sale">
               <div class="product-card__media">
-                <img class="product-card__image" src="images/organizer.jpg" alt="Настольный органайзер с канцелярией и мелочами" width="960" height="615" loading="lazy" decoding="async">
+                <picture><source type="image/webp" srcset="images/organizer-480.webp 480w, images/organizer-960.webp 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)"><img class="product-card__image" src="images/organizer-480.jpg" srcset="images/organizer-480.jpg 480w, images/organizer.jpg 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)" alt="Настольный органайзер с канцелярией и мелочами" width="960" height="615" loading="lazy" decoding="async"></picture>
                 <span class="product-card__badge product-card__badge--sale">Скидка</span>
               </div>
               <p class="product-card__category">Для рабочего стола</p>
@@ -102,7 +107,7 @@
           <div class="products-grid">
             <article class="product-card">
               <div class="product-card__media">
-                <img class="product-card__image" src="images/mug.jpg" alt="Красная дорожная термокружка с крышкой" width="816" height="1524" loading="lazy" decoding="async">
+                <picture><source type="image/webp" srcset="images/mug-480.webp 480w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)"><img class="product-card__image" src="images/mug-480.jpg" srcset="images/mug-480.jpg 480w, images/mug.jpg 816w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)" alt="Красная дорожная термокружка с крышкой" width="816" height="1524" loading="lazy" decoding="async"></picture>
               </div>
               <p class="product-card__category">В дорогу</p>
               <h4 class="product-card__title">Термокружка «Ритм»</h4>
@@ -114,7 +119,7 @@
 
             <article class="product-card product-card--new">
               <div class="product-card__media">
-                <img class="product-card__image" src="images/backpack.jpg" alt="Красный рюкзак с передним карманом" width="960" height="1194" loading="lazy" decoding="async">
+                <picture><source type="image/webp" srcset="images/backpack-480.webp 480w, images/backpack-960.webp 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)"><img class="product-card__image" src="images/backpack-480.jpg" srcset="images/backpack-480.jpg 480w, images/backpack.jpg 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)" alt="Красный рюкзак с передним карманом" width="960" height="1194" loading="lazy" decoding="async"></picture>
                 <span class="product-card__badge product-card__badge--new">Новинка</span>
               </div>
               <p class="product-card__category">В дорогу</p>
@@ -132,7 +137,7 @@
           <div class="products-grid">
             <article class="product-card product-card--unavailable">
               <div class="product-card__media">
-                <img class="product-card__image" src="images/headphones.jpg" alt="Чёрные полноразмерные наушники на тёмном фоне" width="960" height="641" loading="lazy" decoding="async">
+                <picture><source type="image/webp" srcset="images/headphones-480.webp 480w, images/headphones-960.webp 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)"><img class="product-card__image" src="images/headphones-480.jpg" srcset="images/headphones-480.jpg 480w, images/headphones.jpg 960w" sizes="(min-width: 1024px) 340px, (min-width: 640px) 46vw, calc(100vw - 64px)" alt="Чёрные полноразмерные наушники на тёмном фоне" width="960" height="641" loading="lazy" decoding="async"></picture>
                 <span class="product-card__badge product-card__badge--unavailable">Нет в наличии</span>
               </div>
               <p class="product-card__category">Аудио</p>

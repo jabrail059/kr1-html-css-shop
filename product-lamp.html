@@ -6,7 +6,11 @@
   <meta name="description" content="Лампа «Фокус» — описание и характеристики товара.">
   <title>Лампа «Фокус» — ShopProject</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +39,7 @@
 
     <article class="product-detail">
       <div class="product-detail__media">
-        <img class="product-detail__image" src="images/lamp.jpg" alt="Чёрная настольная лампа на светлом фоне" width="960" height="961" decoding="async">
+        <picture><source type="image/webp" srcset="images/lamp-480.webp 480w, images/lamp-960.webp 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)"><img class="product-detail__image" src="images/lamp-480.jpg" srcset="images/lamp-480.jpg 480w, images/lamp.jpg 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)" alt="Чёрная настольная лампа на светлом фоне" width="960" height="961" decoding="async"></picture>
       </div>
       <div class="product-detail__content">
         <p class="product-detail__category"><a href="catalog.html#desk">Для рабочего стола</a></p>
@@ -55,11 +59,7 @@
           <a class="button button--secondary" href="catalog.html#desk">Вернуться в каталог</a>
         </div>
         <h2 class="product-detail__heading">Характеристики</h2>
-        <dl class="product-detail__specs">
-            <div class="product-detail__spec-row"><dt>Режимы освещения</dt><dd>3</dd></div>
-            <div class="product-detail__spec-row"><dt>Цветовая температура</dt><dd>3000–6000 К</dd></div>
-            <div class="product-detail__spec-row"><dt>Питание</dt><dd>USB-C</dd></div>
-        </dl>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Характеристики товара, таблица с прокруткой"><table class="product-table"><caption>Характеристики товара</caption><tbody><tr><th scope="row">Режимы освещения</th><td>3</td></tr><tr><th scope="row">Цветовая температура</th><td>3000–6000 К</td></tr><tr><th scope="row">Питание</th><td>USB-C</td></tr></tbody></table></div>
       </div>
     </article>
 

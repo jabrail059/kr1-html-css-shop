@@ -1,0 +1,7 @@
+{
+  "name": "kr1-html-css-shop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node scripts/check.cjs", "audit:a11y": "node scripts/audit.mjs" },
+  "devDependencies": { "lighthouse": "13.0.1", "playwright": "1.62.1" }
+}

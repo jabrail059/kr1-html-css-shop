@@ -6,7 +6,11 @@
   <meta name="description" content="Термокружка «Ритм» — описание и характеристики товара.">
   <title>Термокружка «Ритм» — ShopProject</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +39,7 @@
 
     <article class="product-detail">
       <div class="product-detail__media">
-        <img class="product-detail__image" src="images/mug.jpg" alt="Красная дорожная термокружка с крышкой" width="816" height="1524" decoding="async">
+        <picture><source type="image/webp" srcset="images/mug-480.webp 480w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)"><img class="product-detail__image" src="images/mug-480.jpg" srcset="images/mug-480.jpg 480w, images/mug.jpg 816w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)" alt="Красная дорожная термокружка с крышкой" width="816" height="1524" decoding="async"></picture>
       </div>
       <div class="product-detail__content">
         <p class="product-detail__category"><a href="catalog.html#travel">В дорогу</a></p>
@@ -55,11 +59,7 @@
           <a class="button button--secondary" href="catalog.html#travel">Вернуться в каталог</a>
         </div>
         <h2 class="product-detail__heading">Характеристики</h2>
-        <dl class="product-detail__specs">
-            <div class="product-detail__spec-row"><dt>Объём</dt><dd>450 мл</dd></div>
-            <div class="product-detail__spec-row"><dt>Крышка</dt><dd>Герметичная</dd></div>
-            <div class="product-detail__spec-row"><dt>Сохранение тепла</dt><dd>До 6 часов</dd></div>
-        </dl>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Характеристики товара, таблица с прокруткой"><table class="product-table"><caption>Характеристики товара</caption><tbody><tr><th scope="row">Объём</th><td>450 мл</td></tr><tr><th scope="row">Крышка</th><td>Герметичная</td></tr><tr><th scope="row">Сохранение тепла</th><td>До 6 часов</td></tr></tbody></table></div>
       </div>
     </article>
 
