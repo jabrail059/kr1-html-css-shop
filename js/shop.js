@@ -38,7 +38,9 @@
   notice.setAttribute('role', 'status');
   document.querySelector('main').append(notice);
   const clear = button('Очистить корзину', () => { cart = {}; update(); });
-  dialog.append(heading, list, total, clear, button('Закрыть корзину', () => dialog.close()));
+  const actions = make('div', 'cart__actions');
+  actions.append(clear, button('Закрыть корзину', () => dialog.close()));
+  dialog.append(heading, list, total, actions);
   document.body.append(dialog);
   function update() {
     const previousFocus = document.activeElement?.dataset.cartControl;
@@ -61,7 +63,9 @@
       const remove = button('Удалить', () => { delete cart[id]; update(); });
       remove.setAttribute('aria-label', `Удалить: ${product.title}`);
       remove.dataset.cartControl = `${id}-remove`;
-      row.append(minus, make('span', '', `${quantity} шт.`), plus, remove);
+      const quantityControls = make('div', 'cart__quantity');
+      quantityControls.append(minus, make('span', '', `${quantity} шт.`), plus);
+      row.append(quantityControls, remove);
       list.append(row);
     });
     if (!count) list.append(make('li', '', 'Корзина пуста. Добавьте товар из каталога.'));
