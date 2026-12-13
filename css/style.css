@@ -114,6 +114,11 @@ a:focus-visible {
   background-color: var(--color-surface-accent);
   border-radius: var(--radius-lg);
 }
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
 .section {
   max-width: var(--container-width);
   margin: 0 auto var(--space-xl);

@@ -106,8 +106,10 @@ function Home({ onAdd, onOrder }) { return (<>
         Товары для удобной учёбы, рабочего места и поездок.
         Посмотрите популярные модели или откройте полный каталог.
       </p>
-      <a className="button button--primary hero__button" href="#popular">Перейти к товарам</a>
-      <a className="button button--secondary hero__button" href="catalog.html">Весь каталог</a>
+      <div className="hero__actions">
+        <a className="button button--primary hero__button" href="#popular">Перейти к товарам</a>
+        <a className="button button--secondary hero__button" href="catalog.html">Весь каталог</a>
+      </div>
     </section>
 
     <section className="section" id="advantages">
