@@ -24,7 +24,9 @@
     element.addEventListener('click', action);
     return element;
   };
-  const open = button('Корзина', () => dialog.showModal());
+  const open = button('Корзина', () => {
+    if (!document.querySelector('dialog[open]')) dialog.showModal();
+  });
   open.classList.add('cart-open');
   document.querySelector('.site-header__inner').append(open);
   const dialog = make('dialog', 'cart-dialog');
@@ -38,8 +40,21 @@
   notice.setAttribute('role', 'status');
   document.querySelector('main').append(notice);
   const clear = button('Очистить корзину', () => { cart = {}; update(); });
+  const checkout = button('Оформить заказ', () => {
+    const items = Object.entries(cart).map(([id, quantity]) => ({
+      title: byId(id).title, quantity, unitPrice: price(byId(id))
+    }));
+    if (!items.length || !window.shopOrder) return;
+    // Сначала закрываем корзину: два модальных dialog не должны перекрываться.
+    dialog.close();
+    window.shopOrder.open({
+      items, returnFocus: open,
+      onSuccess: () => { cart = {}; update(); }
+    });
+  });
+  checkout.classList.replace('button--secondary', 'button--primary');
   const actions = make('div', 'cart__actions');
-  actions.append(clear, button('Закрыть корзину', () => dialog.close()));
+  actions.append(checkout, clear, button('Закрыть корзину', () => dialog.close()));
   dialog.append(heading, list, total, actions);
   document.body.append(dialog);
   function update() {
@@ -50,7 +65,7 @@
     Object.entries(cart).forEach(([id, quantity]) => {
       const product = byId(id);
       count += quantity;
-      sum += price(product) * quantity;
+      sum += Math.round(price(product) * 100) * quantity;
       const row = make('li', 'cart__item');
       row.append(make('span', 'cart__name', `${product.title} — ${formatPrice(price(product))}`));
       const minus = button('−', () => { if (--cart[id] === 0) delete cart[id]; update(); });
@@ -69,9 +84,10 @@
       list.append(row);
     });
     if (!count) list.append(make('li', '', 'Корзина пуста. Добавьте товар из каталога.'));
-    total.textContent = `Итого: ${formatPrice(sum)}`;
+    total.textContent = `Итого: ${formatPrice(sum / 100)}`;
     open.textContent = `Корзина (${count})`;
     clear.disabled = count === 0;
+    checkout.disabled = count === 0;
     if (previousFocus) (Array.from(list.querySelectorAll('button')).find(b => b.dataset.cartControl === previousFocus) || dialog.querySelector('button:not(:disabled)')).focus();
     try { localStorage.setItem(storageKey, JSON.stringify(cart)); } catch {
       notice.textContent = 'Корзина сохранится только до обновления страницы: хранилище браузера недоступно.';

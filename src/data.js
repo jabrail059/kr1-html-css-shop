@@ -150,4 +150,12 @@ export function normalizeCart(saved) {
  if(saved && typeof saved === 'object') for(const p of products) if(p.isAvailable && Number.isInteger(saved[p.id]) && saved[p.id]>0) result[p.id]=Math.min(saved[p.id],99);
  return result;
 }
-export const total = cart => Object.entries(cart).reduce((sum,[id,n])=>sum+price(byId(id))*n,0);
+export function createOrderSnapshot(cart) {
+ const items = Object.entries(normalizeCart(cart)).map(([id, quantity]) => {
+  const product = byId(id);
+  const unitPriceCents = Math.round(price(product) * 100);
+  return { id, title: product.title, quantity, unitPriceCents, subtotalCents: unitPriceCents * quantity };
+ });
+ return { items, totalCents: items.reduce((sum, item) => sum + item.subtotalCents, 0) };
+}
+export const total = cart => createOrderSnapshot(cart).totalCents / 100;

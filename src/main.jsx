@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { products, details, byId, price, formatPrice, selectProducts, total, normalizeCart, createProductSummary } from './data.js';
+import { products, details, byId, price, formatPrice, selectProducts, total, normalizeCart, createOrderSnapshot, createProductSummary } from './data.js';
 import '../css/style.css';
 import '../css/responsive.css';
 
@@ -18,7 +18,7 @@ function Header({page,count,onCart}) {
   </div></header>;
 }
 function Footer(){return <><footer className="site-footer" id="contacts"><p className="site-footer__text">© 2026 ShopProject. Все права защищены.</p><p className="site-footer__text">Товары для учёбы, работы и поездок.</p></footer><a className="back-to-top" href="#">↑ Наверх</a></>;}
-function AddButton({product,onAdd}){return <button className="button button--secondary" type="button" disabled={!product.isAvailable} aria-label={'В корзину: '+product.title} onClick={()=>onAdd(product.id)}>В корзину</button>;}
+function AddButton({product,onAdd}){return <button className="button button--secondary" type="button" data-cart-add={product.id} disabled={!product.isAvailable} aria-label={'В корзину: '+product.title} onClick={()=>onAdd(product.id)}>В корзину</button>;}
 function ProductCard({product,home=false,onAdd,onOrder}){
   const info=details[product.id], image=info.image;
   return <article className={['product-card',info.modifier].filter(Boolean).join(' ')} id={home?'product-'+product.id:undefined} data-product-id={product.id}>
@@ -57,26 +57,36 @@ function Catalog({onAdd,onOrder}){
     </div>
   </>;
 }
-function Modal({className,label,id,onClose,children}){
+function Modal({className,label,id,onClose,initialFocus,trapFocus=false,children}){
   const ref=useRef(null);
-  useEffect(()=>{const dialog=ref.current;dialog.showModal();return ()=>{if(dialog.open)dialog.close();};},[]);
-  return <dialog ref={ref} id={id} className={className} aria-labelledby={label} onCancel={e=>{e.preventDefault();onClose();}}>{children}</dialog>;
+  useEffect(()=>{const dialog=ref.current;dialog.showModal();if(initialFocus)dialog.querySelector(initialFocus)?.focus({preventScroll:true});dialog.scrollTop=0;return ()=>{if(dialog.open)dialog.close();};},[]);
+  function onKeyDown(e){
+    if(!trapFocus||e.key!=='Tab')return;
+    const controls=[...ref.current.querySelectorAll('input:not([type="hidden"]), select, textarea, button')].filter(el=>!el.disabled&&el.getClientRects().length);
+    const first=controls[0],last=controls.at(-1);
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  }
+  return <dialog ref={ref} id={id} className={className} aria-labelledby={label} onKeyDown={onKeyDown} onCancel={e=>{e.preventDefault();onClose();}}>{children}</dialog>;
 }
 function Cart({cart,onChange,onClear,onClose,onCheckout}){
   const items=Object.entries(cart);
   return <Modal className="cart-dialog" label="cart-title" onClose={onClose}>
     <h2 id="cart-title">Корзина</h2>
-    <ul className="cart__list">{items.length===0&&<li>Корзина пуста. Добавьте товар из каталога.</li>}{items.map(([id,n])=>{const p=byId(id);return <li key={id} className="cart__item"><span className="cart__name">{p.title} — {formatPrice(price(p))}</span><div className="cart__quantity"><button type="button" className="button button--secondary" aria-label={'Уменьшить количество: '+p.title} onClick={()=>onChange(id,-1)}>−</button><span>{n} шт.</span><button type="button" className="button button--secondary" aria-label={'Увеличить количество: '+p.title} disabled={n>=99} onClick={()=>onChange(id,1)}>+</button></div><button type="button" className="button button--secondary" aria-label={'Удалить: '+p.title} onClick={()=>onChange(id,-n)}>Удалить</button></li>;})}</ul>
+    <ul className="cart__list">{items.length===0&&<li>Корзина пуста. Добавьте товар из каталога.</li>}{items.map(([id,n])=>{const p=byId(id);return <li key={id} className="cart__item"><span className="cart__name">{p.title} — {formatPrice(price(p))}</span><div className="cart__quantity"><button type="button" className="button button--secondary" data-cart-control={id+'-minus'} aria-label={'Уменьшить количество: '+p.title} onClick={()=>onChange(id,-1)}>−</button><span>{n} шт.</span><button type="button" className="button button--secondary" data-cart-control={id+'-plus'} aria-label={'Увеличить количество: '+p.title} disabled={n>=99} onClick={()=>onChange(id,1)}>+</button></div><button type="button" className="button button--secondary" aria-label={'Удалить: '+p.title} onClick={()=>onChange(id,-n)}>Удалить</button></li>;})}</ul>
     <p className="cart__total" role="status">Итого: {formatPrice(total(cart))}</p>
     <div className="cart__actions"><button type="button" className="button button--primary" disabled={!items.length} onClick={onCheckout}>Оформить заказ</button><button type="button" className="button button--secondary" disabled={!items.length} onClick={onClear}>Очистить корзину</button><button type="button" className="button button--secondary" onClick={onClose}>Закрыть корзину</button></div>
   </Modal>;
 }
 function OrderForm({order,onClose,onSuccess}){
+  const snapshot=order.snapshot;
+  const orderLines=snapshot?.items.map(item=>`${item.title} — ${item.quantity} шт. × ${formatPrice(item.unitPriceCents/100)} = ${formatPrice(item.subtotalCents/100)}`);
   function submit(e){e.preventDefault();const form=e.currentTarget;for(const f of form.elements)if(f.willValidate){if(!f.checkValidity())f.setAttribute('aria-invalid','true');else f.removeAttribute('aria-invalid');}if(!form.checkValidity()){form.reportValidity();return;}onSuccess();}
-  return <Modal className="order-dialog" id="order-dialog" label="order-dialog-title" onClose={onClose}>
-    <h2 className="order-dialog__title" id="order-dialog-title">Оформление заявки</h2>
-    {order.items?<><ul className="cart__list">{Object.entries(order.items).map(([id,n])=><li key={id}>{byId(id).title} — {n} шт. × {formatPrice(price(byId(id)))}</li>)}</ul><p className="cart__total">Итого: {formatPrice(total(order.items))}</p></>:<p className="order-dialog__product">Товар: <strong>{order.title}</strong></p>}
+  return <Modal className="order-dialog" id="order-dialog" label="order-dialog-title" onClose={onClose} initialFocus="#order-name" trapFocus>
+    <h2 className="order-dialog__title" id="order-dialog-title">{snapshot?'Оформление заказа':'Оформление заявки'}</h2>
+    {snapshot?<section id="order-summary" aria-labelledby="order-summary-title"><h3 id="order-summary-title">Товары из корзины</h3><ul className="cart__list">{orderLines.map((line,index)=><li className="cart__item" key={snapshot.items[index].id}>{line}</li>)}</ul><p className="cart__total">Итого: {formatPrice(snapshot.totalCents/100)}</p><p className="order-dialog__product">Цены указаны с учётом скидок. Это учебное оформление без отправки данных на сервер.</p></section>:<p className="order-dialog__product">Товар: <strong>{order.title}</strong></p>}
     <form className="order-form" id="order-form" noValidate onSubmit={submit} onInput={e=>{if(e.target.validity?.valid)e.target.removeAttribute('aria-invalid');}}>
+      <input id="selected-product" name="selected-product" type="hidden" readOnly value={snapshot?[...orderLines,`Итого: ${formatPrice(snapshot.totalCents/100)}`].join('\n'):order.title}/>
       <div className="order-form__field"><label className="order-form__label" htmlFor="order-name">Имя</label><input className="order-form__input" id="order-name" name="name" type="text" minLength={2} autoComplete="given-name" required/></div>
       <div className="order-form__field"><label className="order-form__label" htmlFor="order-email">E-mail</label><input className="order-form__input" id="order-email" name="email" type="email" autoComplete="email" required/></div>
       <div className="order-form__field"><label className="order-form__label" htmlFor="order-phone">Телефон</label><input className="order-form__input" id="order-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="+7 (900) 000-00-00" pattern={"\\+7 \\(\\d{3}\\) \\d{3}-\\d{2}-\\d{2}"} required/><small className="order-form__hint">Формат: +7 (900) 000-00-00</small></div>
@@ -585,13 +595,13 @@ function App(){
   function add(id){changeQuantity(id,1);setNotice(byId(id).title+' добавлен в корзину.');}
   function open(type,extra={}){trigger.current=document.activeElement;setSuccess('');setModal({type,...extra});}
   function close(){setModal(null);requestAnimationFrame(()=>trigger.current?.focus());}
-  function finish(){if(modal.items)setCart({});close();setNotice('');setSuccess('Заявка заполнена. Отправка на сервер не выполняется.');}
+  function finish(){if(modal.snapshot)setCart({});close();setNotice('');setSuccess(modal.snapshot?'Учебный заказ оформлен. Корзина очищена. Данные не отправлялись на сервер.':'Заявка заполнена. Данные не отправлялись на сервер.');}
   const props={onAdd:add,onOrder:title=>open('order',{title})};
   return <><Header page={page} count={count} onCart={()=>open('cart')}/><main>
     {page==='catalog.html'?<Catalog {...props}/>:page==='contacts.html'?<Contacts/>:id?<ProductPage id={id} {...props}/>:<Home {...props}/>}
     {success&&<p className="success-message" role="status" id="success-message">{success}</p>}<p className="cart__notice" role="status">{notice}</p>{storageFailed&&<p role="status">Корзина сохранится только до обновления страницы.</p>}
     </main><Footer/>
-    {modal?.type==='cart'&&<Cart cart={cart} onChange={changeQuantity} onClear={()=>setCart({})} onClose={close} onCheckout={()=>{if(count)setModal({type:'order',items:{...cart}});}}/>}
+    {modal?.type==='cart'&&<Cart cart={cart} onChange={changeQuantity} onClear={()=>setCart({})} onClose={close} onCheckout={()=>{if(count)setModal({type:'order',snapshot:createOrderSnapshot(cart)});}}/>}
     {modal?.type==='order'&&<OrderForm order={modal} onClose={close} onSuccess={finish}/>}
   </>;
 }
