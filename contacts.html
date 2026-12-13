@@ -8,63 +8,13 @@
   <meta property="og:title" content="ShopProject">
   <meta property="og:description" content="Товары для учёбы, рабочего места и поездок.">
   <title>Контакты — ShopProject</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <script src="js/data.js" defer></script>
-  <script src="js/main.js" defer></script>
-  <script src="js/shop.js" defer></script>
+
+
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">ShopProject</a>
-      <nav class="site-nav" aria-label="Основная навигация">
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#contacts">Обратная связь</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#faq">FAQ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-      <a class="breadcrumbs__link" href="index.html">Главная</a>
-      <span class="breadcrumbs__current" aria-current="page">Контакты</span>
-    </nav>
-
-    <section class="section">
-      <h1 class="section__title">Контакты</h1>
-      <p class="section__description">
-        Здесь размещается контактная информация учебного интернет-магазина.
-      </p>
-
-      <ul>
-        <li>Телефон: +7 (900) 000-00-00</li>
-        <li>E-mail: info@example.com</li>
-        <li>Адрес: г. Москва, учебный проект</li>
-      </ul>
-    </section>
-
-    <section class="section" id="feedback">
-      <h2 class="section__title">Обратная связь</h2>
-      <p class="section__description">
-        Для оформления заявки нажмите «Заказать» на странице нужного товара.
-      </p>
-      <a class="button button--primary" href="catalog.html">Выбрать товар</a>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p class="site-footer__text">&copy; 2026 ShopProject. Все права защищены.</p>
-    <p class="site-footer__text">Товары для учёбы, работы и поездок.</p>
-  </footer>
-  <a class="back-to-top" href="#">↑ Наверх</a>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <noscript>Для работы магазина включите JavaScript.</noscript>
 </body>
 </html>
