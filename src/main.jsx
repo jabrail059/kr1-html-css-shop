@@ -12,7 +12,7 @@ function Header({page,count,onCart}) {
   return <header className="site-header"><div className="site-header__inner">
     <a className="site-header__logo" href="index.html">ShopProject</a>
     <nav className="site-nav" aria-label="Основная навигация"><ul className="site-nav__list">
-      {links.map(([href,title])=><li className="site-nav__item" key={href}><a className={'site-nav__link'+(page===href?' site-nav__link--active':'')} href={href} aria-current={page===href?'page':undefined}>{title}</a></li>)}
+      {links.map(([href,title])=>{const active=page===href||(page.startsWith('product-')&&href==='catalog.html');return <li className="site-nav__item" key={href}><a className={'site-nav__link'+(active?' site-nav__link--active':'')} href={href} aria-current={active?'page':undefined}>{title}</a></li>;})}
     </ul></nav>
     <button className="button button--secondary cart-open" type="button" onClick={onCart}>Корзина ({count})</button>
   </div></header>;
@@ -38,16 +38,18 @@ function Catalog({onAdd,onOrder}){
   const [sort,setSort]=useState('default');
   const found=selectProducts(query,category,sort);
   const search=useRef(null);
-  const reset=()=>{setQuery('');setCategory('all');setSort('default');};
+  useEffect(()=>{const syncHash=()=>setCategory(categories.some(([id])=>id===location.hash.slice(1))?location.hash.slice(1):'all');window.addEventListener('hashchange',syncHash);return()=>window.removeEventListener('hashchange',syncHash);},[]);
+  const chooseCategory=id=>{setCategory(id);history.replaceState(null,'',id==='all'?'catalog.html':'#'+id);};
+  const reset=()=>{setQuery('');chooseCategory('all');setSort('default');};
   return <>
     <nav className="breadcrumbs" aria-label="Хлебные крошки"><a className="breadcrumbs__link" href="index.html">Главная</a><span className="breadcrumbs__current" aria-current="page">Каталог</span></nav>
     <section className="section"><h1 className="section__title">Каталог товаров</h1><p className="section__description">Шесть товаров для удобного рабочего места, учёбы и поездок. Нажмите «Подробнее», чтобы открыть страницу товара.</p></section>
     <div className="catalog-layout">
-      <aside className="catalog-filters"><h2 className="catalog-filters__title">Категории</h2><nav className="catalog-filters__nav" aria-label="Категории каталога"><ul className="catalog-filters__list">{categories.slice(1).map(([id,label])=><li key={id}><a className="catalog-filters__link" href={'#'+id} onClick={e=>{e.preventDefault();setCategory(id);search.current.focus();}}>{label}</a></li>)}</ul></nav></aside>
+      <aside className="catalog-filters"><h2 className="catalog-filters__title">Категории</h2><nav className="catalog-filters__nav" aria-label="Категории каталога"><ul className="catalog-filters__list">{categories.slice(1).map(([id,label])=><li key={id}><a className="catalog-filters__link" href={'#'+id} onClick={e=>{e.preventDefault();chooseCategory(id);search.current.focus();}}>{label}</a></li>)}</ul></nav></aside>
       <section className="catalog-products"><h2 className="catalog-products__title">Все товары <span className="catalog-products__count">{found.length} товаров</span></h2>
       <form className="catalog-controls" role="search" aria-label="Поиск и фильтры каталога" onSubmit={e=>e.preventDefault()}>
         <label>Поиск по названию<input ref={search} id="catalog-search" type="search" value={query} onChange={e=>setQuery(e.target.value)}/></label>
-        <label>Категория<select id="catalog-category" value={category} onChange={e=>setCategory(e.target.value)}>{categories.map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label>
+        <label>Категория<select id="catalog-category" value={category} onChange={e=>chooseCategory(e.target.value)}>{categories.map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label>
         <label>Сортировка<select id="catalog-sort" value={sort} onChange={e=>setSort(e.target.value)}><option value="default">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></label>
         <button className="button button--secondary" type="button" onClick={reset}>Сбросить</button>
       </form><p role="status">{found.length?'Найдено товаров: '+found.length:'Товары не найдены. Измените поиск или сбросьте фильтры.'}</p>
