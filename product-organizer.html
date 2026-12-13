@@ -5,94 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Органайзер «Порядок» — описание и характеристики товара.">
   <title>Органайзер «Порядок» — ShopProject</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <script src="js/data.js" defer></script>
-  <script src="js/main.js" defer></script>
-  <script src="js/shop.js" defer></script>
+
+
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">ShopProject</a>
-      <nav class="site-nav" aria-label="Основная навигация">
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html">Каталог</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#contacts">Обратная связь</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#faq">FAQ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-      <a class="breadcrumbs__link" href="index.html">Главная</a>
-      <span class="breadcrumbs__current"><a class="breadcrumbs__link" href="catalog.html">Каталог</a></span>
-      <span class="breadcrumbs__current" aria-current="page">Органайзер «Порядок»</span>
-    </nav>
-
-    <article class="product-detail">
-      <div class="product-detail__media">
-        <picture><source type="image/webp" srcset="images/organizer-480.webp 480w, images/organizer-960.webp 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)"><img class="product-detail__image" src="images/organizer-480.jpg" srcset="images/organizer-480.jpg 480w, images/organizer.jpg 960w" sizes="(min-width: 768px) 530px, calc(100vw - 32px)" alt="Настольный органайзер с канцелярией и мелочами" width="960" height="615" decoding="async"></picture>
-      </div>
-      <div class="product-detail__content">
-        <p class="product-detail__category"><a href="catalog.html#desk">Для рабочего стола</a></p>
-        <h1 class="product-detail__title">Органайзер «Порядок»</h1>
-        <div class="product-detail__rating">
-          <span class="product-detail__stars product-detail__stars--five" role="img" aria-label="Средняя оценка 5,0 из 5 звёзд">★★★★★</span>
-          <strong>5,0</strong>
-          <a href="#product-reviews">2 отзыва</a>
-        </div>
-        <h2 class="product-detail__heading">О товаре</h2>
-        <p class="product-detail__description">Канцелярия, заметки и мелочи всегда под рукой. Отделения помогают поддерживать порядок на столе.</p>
-        <p class="product-detail__description">Разложите ручки, записки и небольшие принадлежности по отдельным секциям. Органайзер подойдёт для учебного или домашнего рабочего места.</p>
-        <p class="product-detail__availability">В наличии</p>
-        <p class="product-detail__price"><del class="product-detail__old-price">1 290 ₽</del> 990 ₽</p>
-        <div class="product-detail__actions">
-          <button class="button button--primary" type="button" data-product="Органайзер «Порядок»">Заказать</button>
-          <a class="button button--secondary" href="catalog.html#desk">Вернуться в каталог</a>
-        </div>
-        <h2 class="product-detail__heading">Характеристики</h2>
-        <div class="table-wrapper" tabindex="0" role="region" aria-label="Характеристики товара, таблица с прокруткой"><table class="product-table"><caption>Характеристики товара</caption><tbody><tr><th scope="row">Отделения</th><td>3</td></tr><tr><th scope="row">Размер</th><td>28 × 14 см</td></tr><tr><th scope="row">Корпус</th><td>Легко очищается</td></tr></tbody></table></div>
-      </div>
-    </article>
-
-    <section class="section product-reviews" id="product-reviews" aria-labelledby="product-reviews-title">
-      <div class="product-reviews__header">
-        <h2 class="section__title" id="product-reviews-title">Отзывы о товаре</h2>
-        <span class="product-reviews__count">2 отзыва</span>
-      </div>
-      <div class="reviews-grid">
-        <article class="review-card review-card--featured">
-          <div class="review-card__person">
-            <span class="review-card__avatar" aria-hidden="true">О</span>
-            <h3 class="review-card__author">Ольга</h3>
-          </div>
-          <div class="review-card__rating"><span class="review-card__stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span><span class="review-card__score">5,0</span></div>
-          <blockquote class="review-card__quote">Наконец-то ручки и мелочи лежат в одном месте, стол стал аккуратнее.</blockquote>
-        </article>
-        <article class="review-card">
-          <div class="review-card__person">
-            <span class="review-card__avatar" aria-hidden="true">П</span>
-            <h3 class="review-card__author">Павел</h3>
-          </div>
-          <div class="review-card__rating"><span class="review-card__stars" role="img" aria-label="5 из 5 звёзд">★★★★★</span><span class="review-card__score">5,0</span></div>
-          <blockquote class="review-card__quote">Удобно держать заметки рядом с рабочими принадлежностями.</blockquote>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p class="site-footer__text">&copy; 2026 ShopProject. Все права защищены.</p>
-    <p class="site-footer__text">Товары для учёбы, работы и поездок.</p>
-  </footer>
-  <a class="back-to-top" href="#">↑ Наверх</a>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <noscript>Для работы магазина включите JavaScript.</noscript>
 </body>
 </html>
