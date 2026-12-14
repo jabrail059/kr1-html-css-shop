@@ -78,6 +78,20 @@ main { padding-bottom: 80px; }
 }
 
 .cart-open { flex-shrink: 0; margin-top: 12px; white-space: nowrap; }
+.shop-header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.shop-header-actions .cart-open { margin-top: 0; }
+.shop-header-actions .button { white-space: nowrap; }
+.product-extras { display: flex; flex-wrap: wrap; gap: 8px; }
+.product-extras .button { font-size: .875rem; }
+.catalog-controls .catalog-controls__checkbox { display: flex; align-items: center; gap: 8px; }
+.catalog-controls__checkbox input { width: 20px; min-height: 20px; height: 20px; flex: none; }
+.shop-extras-section { scroll-margin-top: 120px; }
+.shop-extras-list { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-left: 20px; }
+.order-history { padding-left: 24px; }
+.order-history__item { margin-bottom: 16px; overflow-wrap: anywhere; }
+.comparison-table { min-width: max(420px, 100%); }
+.comparison-table th, .comparison-table td { min-width: 120px; vertical-align: top; }
+.comparison-table .button { margin-top: 8px; }
 .cart-dialog { width: min(100% - 32px, 650px); padding: 24px; border: 0; border-radius: 12px; }
 .cart-dialog::backdrop { background: #0008; }
 .cart__list { list-style: none; padding: 0; }
@@ -100,6 +114,7 @@ main { padding-bottom: 80px; }
   .site-header { position: sticky; }
   .site-header__inner { display: flex; }
   .cart-open { margin-top: 0; }
+  .shop-header-actions { margin-top: 0; }
   .site-nav__list { width: auto; flex-wrap: wrap; }
   .product-detail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .order-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -108,7 +123,7 @@ main { padding-bottom: 80px; }
 @media (min-width: 1024px) {
   .catalog-layout { grid-template-columns: 220px minmax(0, 1fr); grid-template-areas: 'filters products'; }
   .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .catalog-controls { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, 1fr) auto; }
+  .catalog-controls { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, 1fr) auto auto; }
   .catalog-controls > .button { width: auto; }
   .catalog-controls input, .catalog-controls select { font-size: 14px; }
 }
