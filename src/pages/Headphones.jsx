@@ -1,8 +1,9 @@
 import React from 'react';
 import { byId } from '../data.js';
 import { AddButton } from '../components/ProductCard.jsx';
+import { ProductExtras } from '../components/ShopExtras.jsx';
 
-export function Headphones({onAdd,onOrder}){return (<>
+export function Headphones({onAdd,onOrder,favorites,comparison,onFavorite,onCompare}){return (<>
     <nav className="breadcrumbs" aria-label="Хлебные крошки">
       <a className="breadcrumbs__link" href="index.html">Главная</a>
       <span className="breadcrumbs__current"><a className="breadcrumbs__link" href="catalog.html">Каталог</a></span>
@@ -29,7 +30,7 @@ export function Headphones({onAdd,onOrder}){return (<>
         <div className="product-detail__actions">
           <button className="button button--primary" type="button" disabled>Заказать</button>
           <a className="button button--secondary" href="catalog.html#audio">Вернуться в каталог</a>
-        <AddButton product={byId('headphones')} onAdd={onAdd}/></div>
+        <AddButton product={byId('headphones')} onAdd={onAdd}/><ProductExtras product={byId('headphones')} favorite={favorites.includes('headphones')} compared={comparison.includes('headphones')} compareFull={comparison.length>=3} onFavorite={onFavorite} onCompare={onCompare}/></div>
         <h2 className="product-detail__heading">Характеристики</h2>
         <div className="table-wrapper" tabIndex={0} role="region" aria-label="Характеристики товара, таблица с прокруткой"><table className="product-table"><caption>Характеристики товара</caption><tbody><tr><th scope="row">Время работы</th><td>До 24 часов</td></tr><tr><th scope="row">Зарядка</th><td>USB-C</td></tr><tr><th scope="row">Амбушюры</th><td>Мягкие</td></tr></tbody></table></div>
       </div>

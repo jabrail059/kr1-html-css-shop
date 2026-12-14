@@ -1,8 +1,9 @@
 import React from 'react';
 import { byId } from '../data.js';
 import { ProductCard } from '../components/ProductCard.jsx';
+import { RecentlyViewed, OrderHistory } from '../components/ShopExtras.jsx';
 
-export function Home({ onAdd, onOrder }) { return (<>
+export function Home({ onAdd, onOrder, favorites, comparison, onFavorite, onCompare, recent, orders }) { const productProps={onAdd,onOrder,favorites,comparison,onFavorite,onCompare}; return (<>
     <section className="hero">
       <h1 className="hero__title">Всё для учёбы и работы</h1>
       <p className="hero__description">
@@ -29,13 +30,16 @@ export function Home({ onAdd, onOrder }) { return (<>
       <h2 className="section__title">Популярные товары</h2>
 
       <div className="products-grid">
-        <ProductCard product={byId('lamp')} home onAdd={onAdd} onOrder={onOrder}/>
+        <ProductCard product={byId('lamp')} home {...productProps}/>
 
-        <ProductCard product={byId('stand')} home onAdd={onAdd} onOrder={onOrder}/>
+        <ProductCard product={byId('stand')} home {...productProps}/>
 
-        <ProductCard product={byId('mug')} home onAdd={onAdd} onOrder={onOrder}/>
+        <ProductCard product={byId('mug')} home {...productProps}/>
       </div>
     </section>
+
+    <RecentlyViewed ids={recent}/>
+    <OrderHistory orders={orders}/>
 
     <section className="section" id="reviews" aria-labelledby="reviews-title">
       <h2 className="section__title" id="reviews-title">Отзывы покупателей</h2>
