@@ -38,8 +38,10 @@ export function Home({ onAdd, onOrder, favorites, comparison, onFavorite, onComp
       </div>
     </section>
 
-    <RecentlyViewed ids={recent}/>
-    <OrderHistory orders={orders}/>
+    <div className="shop-history-grid">
+      <RecentlyViewed ids={recent}/>
+      <OrderHistory orders={orders}/>
+    </div>
 
     <section className="section" id="reviews" aria-labelledby="reviews-title">
       <h2 className="section__title" id="reviews-title">Отзывы покупателей</h2>
