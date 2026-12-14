@@ -32,13 +32,13 @@ export function Comparison({ids, onRemove}) {
 }
 
 export function RecentlyViewed({ids}) {
-  return <section className="section shop-extras-section" id="recent" aria-labelledby="recent-title"><h2 className="section__title" id="recent-title">Недавно просмотренные</h2>
+  return <section className="section shop-extras-section shop-history-card" id="recent" aria-labelledby="recent-title"><h2 className="section__title" id="recent-title">Недавно просмотренные</h2>
     {ids.length ? <ul className="shop-extras-list">{ids.map(id => <li key={id}><a href={'product-'+id+'.html'}>{byId(id).title}</a></li>)}</ul> : <p>Здесь появятся товары, страницы которых вы открывали.</p>}
   </section>;
 }
 
 export function OrderHistory({orders}) {
-  return <section className="section shop-extras-section" id="orders" aria-labelledby="orders-title"><h2 className="section__title" id="orders-title">История заказов</h2>
+  return <section className="section shop-extras-section shop-history-card" id="orders" aria-labelledby="orders-title"><h2 className="section__title" id="orders-title">История заказов</h2>
     {orders.length ? <ol className="order-history">{orders.map((order,index) => <li key={order.date+'-'+index} className="order-history__item"><strong>{new Intl.DateTimeFormat('ru-RU', {dateStyle:'medium',timeStyle:'short'}).format(new Date(order.date))} — {formatPrice(order.totalCents/100)}</strong><ul>{order.items.map(item => <li key={item.id}>{byId(item.id).title} — {item.quantity} шт. × {formatPrice(item.unitPriceCents/100)}</li>)}</ul></li>)}</ol> : <p>Оформленных заказов пока нет.</p>}
   </section>;
 }
