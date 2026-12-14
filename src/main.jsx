@@ -9,6 +9,7 @@ import { Home } from './pages/Home.jsx';
 import { Catalog } from './pages/Catalog.jsx';
 import { Contacts } from './pages/Contacts.jsx';
 import { ProductPage } from './pages/ProductPage.jsx';
+import { Account } from './pages/Account.jsx';
 import { normalizeIds, normalizeOrders, makeOrderRecord } from './shopExtras.js';
 import '../css/style.css';
 import '../css/responsive.css';
@@ -47,7 +48,7 @@ function App(){
   function toggleComparison(productId){if(!comparison.includes(productId)&&comparison.length>=3){setNotice('Можно сравнить не более трёх товаров. Сначала уберите один из сравнения.');return;}setComparison(previous=>previous.includes(productId)?previous.filter(item=>item!==productId):[...previous,productId]);setNotice('');}
   const props={onAdd:add,onOrder:title=>open('order',{title}),favorites,comparison,onFavorite:toggleFavorite,onCompare:toggleComparison};
   return <><Header page={page} count={count} favoritesCount={favorites.length} comparisonCount={comparison.length} onCart={()=>open('cart')}/><main>
-    {page==='catalog.html'?<Catalog {...props}/>:page==='contacts.html'?<Contacts/>:id?<ProductPage id={id} {...props}/>:<Home {...props} recent={recent} orders={orders}/>}
+    {page==='catalog.html'?<Catalog {...props}/>:page==='account.html'?<Account {...props} cart={cart} onCart={()=>open('cart')} recent={recent} orders={orders}/>:page==='contacts.html'?<Contacts/>:id?<ProductPage id={id} {...props}/>:<Home {...props} recent={recent} orders={orders}/>}
     {success&&<p className="success-message" role="status" id="success-message">{success}</p>}<p className="cart__notice" role="status">{notice}</p>{storageFailed&&<p role="status">Изменения сохранятся только до обновления страницы: хранилище браузера недоступно.</p>}
     </main><Footer/>
     {modal?.type==='cart'&&<Cart cart={cart} onChange={changeQuantity} onClear={()=>setCart({})} onClose={close} onCheckout={()=>{if(count)setModal({type:'order',snapshot:createOrderSnapshot(cart)});}}/>}
